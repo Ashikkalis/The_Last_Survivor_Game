@@ -1,0 +1,4 @@
+repository "The Last Survivor 2025-04-07_16-07-49/The Last Survivor(Stage1&2)@1375791003877@cloud"
+  path "/"
+    br "/main"
+    co "/main"
